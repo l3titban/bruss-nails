@@ -1,4 +1,4 @@
-/* Четыре исходных полароида сохраняют геометрию и анимацию красной нити. */
+/* Галерея работ студии. */
 (() => {
   const grid = document.querySelector('#grid');
   const cards = [...grid.querySelectorAll('.card')];
@@ -31,6 +31,7 @@
 
   function showPage(next) {
     start = wrap(next);
+    grid.style.counterReset = "shot " + start;
     cards.forEach((card, i) => {
       const [src, title, alt] = shots[start + i];
       const image = card.querySelector('img');
