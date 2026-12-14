@@ -70,7 +70,7 @@ try {
       const xL = Math.max(cL * .5, 14);
       // A: штрих под nails → щель между текстом и фото → под первый снимок
       const y0 = h1.b + (lead.t - h1.b) * .46;
-      const gx = Math.max(fig.l - 26, lead.r + 24);
+      const gx = Math.max(fig.l - 26, lead.r + 24, rel($('#hbook')).r + 24);
       const s = Math.min(46, (lead.t - h1.b) * .42);
       const lx = Math.min(nails.r - 2.2 * s, gx - 3.2 * s);
       let d = `M${P(cL + 4, y0 + 10)} C${P(cL + (lx - cL) * .3, y0 - 22)} ${P(cL + (lx - cL) * .7, y0 - 16)} ${P(lx, y0)}`;
@@ -78,7 +78,8 @@ try {
       const [ex, ey] = curlEnd(lx, y0, s * .62, 1, 1);
       const starter = d; // часть, видимая сразу
       d += ` C${P(gx - 14, ey - 6)} ${P(gx + 4, ey + 16)} ${P(gx, ey + 60)}`;
-      d += ` C${P(gx - 4, lead.b + 10)} ${P(gx, p1.t - 50)} ${P(p1.r - 40, p1.t + 40)}`;
+      const hb = rel($('#hbook'));
+      d += ` C${P(gx - 4, Math.max(lead.b, hb.b) + 10)} ${P(gx, p1.t - 50)} ${P(p1.r - 40, p1.t + 40)}`;
       ds.push({ d, starter });
       // B: под снимками, крючок справа, дуга к правому полю
       const sy = Math.max(sp.b + 26, sBody.b + 34);

@@ -7,6 +7,8 @@ window.BRUSS = {
     gis: "https://2gis.ru/ekaterinburg/firm/70000001060606707",
     gisPrices: "https://2gis.ru/ekaterinburg/firm/70000001060606707/tab/prices",
     vk: "https://vk.ru/bruss.nails",
+    // Онлайн-запись на услуги (кнопки в шапке и на обложке)
+    booking: "https://dikidi.net/1859222",
     // ВРЕМЕННО: ссылка на сообщество VK до получения прямой ссылки на запись на мастер-класс.
     masterclass: "https://vk.ru/bruss.nails",
     masterclassIsTemporary: true
