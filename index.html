@@ -38,6 +38,7 @@ h1,h2,p,figure,ul{margin:0}
 @media (max-width:760px){.desk{display:none!important}.mob{display:revert}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="details.css">
 </head>
 <body>
 <div class="page" id="page">
@@ -202,6 +203,20 @@ h1,h2,p,figure,ul{margin:0}
     <div class="slot"><figure class="card" tabindex="0"><div class="im"><img src="assets/blue.webp" width="214" height="193" loading="lazy" alt="Прозрачный маникюр с голубыми блёстками на кончиках"></div><figcaption>Искры</figcaption></figure></div>
     <div class="slot"><figure class="card" tabindex="0"><div class="im"><img src="assets/plum.webp" width="255" height="230" loading="lazy" alt="Сливовый маникюр с фольгированным дизайном"></div><figcaption>Слива</figcaption></figure></div>
   </div>
+  <div class="album-nav" hidden>
+    <button type="button" data-step="-1" aria-label="Предыдущие работы">←</button>
+    <span id="range" aria-live="polite" aria-atomic="true"></span>
+    <button type="button" data-step="1" aria-label="Следующие работы">→</button>
+  </div>
+  <dialog id="viewer" aria-label="Работы мастеров">
+    <button class="dismiss" aria-label="Закрыть" type="button">×</button>
+    <img alt="">
+    <div class="album-nav">
+      <button type="button" data-step="-1" aria-label="Предыдущая работа">←</button>
+      <span id="caption" aria-live="polite"></span>
+      <button type="button" data-step="1" aria-label="Следующая работа">→</button>
+    </div>
+  </dialog>
 </section>
 
 <style>
@@ -272,6 +287,26 @@ h1,h2,p,figure,ul{margin:0}
   <div class="wrap">
     <p class="rub">05<i aria-hidden="true">/</i>Школа Bruss Nails</p>
     <h2 id="edu-h">Обучаем мастеров</h2>
+    <p class="edu-intro">От первого маникюра до работы с клиентами. Выберите программу в студии на Широкой Речке.</p>
+    <div class="courses">
+      <article>
+        <img src="assets/course-basic.webp" width="158" height="109" loading="lazy" alt="Нюдовый маникюр с мягким сиянием">
+        <div><p class="rub">Для начинающих</p><h3>Базовый курс</h3><p>Для тех, кто впервые берёт в&nbsp;руки инструменты и хочет освоить маникюр с&nbsp;нуля.</p></div>
+      </article>
+      <article>
+        <img src="assets/course-pro.webp" width="146" height="108" loading="lazy" alt="Вручение сертификата в студии Bruss Nails">
+        <div><p class="rub">2 месяца</p><h3>С нуля до профи</h3><p>Для тех, кто хочет сделать маникюр своей профессией.</p></div>
+      </article>
+      <article>
+        <img src="assets/course-skills.webp" width="159" height="89" loading="lazy" alt="Розовое покрытие с мелкими блёстками">
+        <div><p class="rub">Для мастеров</p><h3>Повышение квалификации</h3><p>Уже работаете с клиентами? Расскажите, какую технику хотите разобрать с&nbsp;преподавателем.</p></div>
+      </article>
+    </div>
+    <figure class="testimonial">
+      <blockquote>«Во время курса я исправила свои ошибки в обработке кутикулы…».</blockquote>
+      <figcaption>Алёна, курс «Macro маникюр» · <a href="https://yandex.ru/maps/org/bruss_nails/11768604304/reviews/" target="_blank" rel="noopener">Яндекс Карты ↗</a></figcaption>
+    </figure>
+    <p class="edu-note">Напишите нам в VK, чтобы узнать ближайшие даты и стоимость мастер-класса.</p>
     <a class="cta" id="cta" data-link="masterclass" href="https://vk.ru/bruss.nails" target="_blank" rel="noopener">Записаться на мастер-класс <span aria-hidden="true">↗</span></a>
   </div>
 </section>
@@ -301,5 +336,6 @@ h1,h2,p,figure,ul{margin:0}
 </style>
 <script src="data.js"></script>
 <script src="app.js"></script>
+<script src="album.js"></script>
 </body>
 </html>
